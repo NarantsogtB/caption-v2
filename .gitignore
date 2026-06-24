@@ -1,0 +1,49 @@
+# ── Secrets — ХЭЗЭЭ Ч commit хийхгүй ─────────────────────────────
+secret_key.json
+secret_key_tmp.json
+*.pem
+*.key
+.env
+.env.local
+.env.*.local
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+backend/venv/
+venv/
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# ── Node / Next.js ───────────────────────────────────────────────
+node_modules/
+web/.next/
+web/out/
+.npm/
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS / IDE ─────────────────────────────────────────────────────
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Claude Code ──────────────────────────────────────────────────
+.claude/
+
+# ── Temporary / артифакт ─────────────────────────────────────────
+*.tmp
+tmp/
+dist/
+build/
